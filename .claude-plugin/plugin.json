@@ -1,0 +1,19 @@
+{
+  "name": "rabbitsync",
+  "displayName": "RabbitSync",
+  "version": "1.0.0",
+  "description": "Create and manage RabbitSync AI-powered syncs between your apps.",
+  "author": {
+    "name": "RabbitSync",
+    "url": "https://rabbitsync.io"
+  },
+  "homepage": "https://docs.rabbitsync.io/mcp/claude",
+  "repository": "https://github.com/rabbitsyncio/rabbitsync-claude-plugin",
+  "license": "MIT",
+  "keywords": ["sync", "integration", "mcp"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.rabbitsync.io/mcp",
+  "supportUrl": "https://docs.rabbitsync.io/help/support",
+  "privacyPolicyUrl": "https://rabbitsync.io/company/privacy-policy",
+  "termsOfServiceUrl": "https://rabbitsync.io/company/terms-of-service"
+}

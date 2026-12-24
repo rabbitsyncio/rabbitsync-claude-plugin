@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rabbitsync": {
+      "type": "http",
+      "url": "https://mcp.rabbitsync.io/mcp"
+    }
+  }
+}
