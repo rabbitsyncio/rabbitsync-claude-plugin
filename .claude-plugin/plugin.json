@@ -11,7 +11,7 @@
   "repository": "https://github.com/rabbitsyncio/rabbitsync-claude-plugin",
   "license": "MIT",
   "keywords": ["sync", "integration", "mcp"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.rabbitsync.io/mcp",
   "supportUrl": "https://docs.rabbitsync.io/help/support",
   "privacyPolicyUrl": "https://rabbitsync.io/company/privacy-policy",
